@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://legapsa.widodomaruf.my.id/sitemap.xml
+Sitemap: https://legapsa.web.id/sitemap.xml

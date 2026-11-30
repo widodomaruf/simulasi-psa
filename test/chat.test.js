@@ -7,7 +7,7 @@ const diizinkan = (asal) => ASAL_DIIZINKAN.some((rx) => rx.test(asal));
 
 test("asal situs LEGA diizinkan", () => {
   for (const asal of [
-    "https://legapsa.widodomaruf.my.id",
+    "https://legapsa.web.id",
     "https://legapsa.vercel.app",
     "https://simulasi-psa.vercel.app",
     "https://simulasi-psa-git-main-mwidodom.vercel.app",
@@ -18,8 +18,8 @@ test("asal situs LEGA diizinkan", () => {
 test("asal lain ditolak", () => {
   for (const asal of [
     "https://evil.com",
-    "https://legapsa.widodomaruf.my.id.evil.com",
-    "http://legapsa.widodomaruf.my.id",
+    "https://legapsa.web.id.evil.com",
+    "http://legapsa.web.id",
     "https://simulasi-psa.vercel.app.evil.com",
   ]) assert.ok(!diizinkan(asal), asal);
 });

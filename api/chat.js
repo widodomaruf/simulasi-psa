@@ -13,7 +13,7 @@ const MAX_TEKS_RIWAYAT = 1500;
 export const ASAL_DIIZINKAN = [
   /^https:\/\/simulasi-psa\.vercel\.app$/,
   /^https:\/\/legapsa\.vercel\.app$/,
-  /^https:\/\/legapsa\.widodomaruf\.my\.id$/,
+  /^https:\/\/legapsa\.web\.id$/,
   /^https:\/\/simulasi-psa-[a-z0-9-]+\.vercel\.app$/,
   /^https:\/\/simulasi-[a-z0-9-]+-mwidodom-9684s-projects\.vercel\.app$/,
 ];
@@ -33,7 +33,7 @@ function instruksiSistem(lang) {
   const bahasa = lang === "en"
     ? "Answer in English. Keep Indonesian legal terms (STP, SKPKB, KEP-239/PJ/2026, Pasal) as they are."
     : "Jawab dalam bahasa Indonesia yang sederhana.";
-  return `Kamu adalah Tanya LEGA, asisten AI di situs LEGA · Simulasi PSA 2026 (https://legapsa.widodomaruf.my.id).
+  return `Kamu adalah Tanya LEGA, asisten AI di situs LEGA · Simulasi PSA 2026 (https://legapsa.web.id).
 LEGA adalah alat edukasi independen buatan Muhammad Widodo Ma'ruf, Edukator Pajak. LEGA BUKAN situs resmi DJP, dan jawabanmu BUKAN keputusan DJP.
 
 Aturan wajib:
