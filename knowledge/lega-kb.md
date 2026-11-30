@@ -455,6 +455,7 @@ Kirim email ke hi.widodomaruf@gmail.com.
 ## Catatan versi
 
 - **v.2.1.4 (30 November 2026):** Google Analytics 4 ditambahkan, dimuat hanya setelah pengguna menekan Terima di banner. Pengguna bisa mengubah pilihan di Tentang PSA.
+  Surat permohonan bisa diunduh sebagai berkas Word (.doc) untuk diedit sendiri.
 - **v.2.1.3 (26 November 2026):** banding yang pernah diajukan tidak bisa ikut PSA, meskipun dicabut; gugatan tetap bisa dicabut. Tanya jawab baru: keputusan pengurangan sanksi tidak bisa diajukan keberatan, batas dua kali permohonan, pembayaran 10% yang kurang, siapa yang bisa memanfaatkan, PPh final UMKM, cara menghitung 10%, pembayaran sebelum 8 Oktober, SPT pembetulan, dan Coretax.
 - **v.2.1.2 (24 November 2026):** animasi halus di pita atas, kartu, laci menu HP, dan lambaian robot Tanya LEGA. FAQ: rujukan menu yang sudah dihapus diganti Kalkulator Lengkap; ditambah pertanyaan apakah LEGA situs resmi DJP. Kamus pasal tidak berubah isinya.
 - **v.2.1.1 (21 November 2026):** panah dekoratif di pilihan Cek Syarat dihapus; tautan dan tombol kecil di layar komputer diperbesar area kliknya (minimal 24 px). Tidak ada perubahan isi, aturan, atau skenario.
