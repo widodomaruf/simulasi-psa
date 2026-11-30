@@ -1,7 +1,7 @@
 ---
 judul: Basis pengetahuan LEGA (Simulasi PSA 2026)
-versi_situs: v.2.1.3
-diperbarui: 26 November 2026
+versi_situs: v.2.1.4
+diperbarui: 30 November 2026
 bahasa: Indonesia
 sumber: https://legapsa.widodomaruf.my.id (kode di github.com/widodomaruf/simulasi-psa)
 dasar_hukum: PMK 71 Tahun 2026; KEP-239/PJ/2026
@@ -38,6 +38,9 @@ LEGA **gratis**. Tidak ada paket berbayar, tidak perlu daftar akun, dan tidak ad
 - Situs ini alat bantu edukasi. Hasil simulasi bukan keputusan DJP.
 - Semua hitungan berjalan di peramban pengguna. Isian kalkulator dan surat **tidak dikirim ke server mana pun**. Yang disimpan di peramban hanya pilihan tema, bahasa, dan jawaban tanya-jawab supaya tidak hilang saat halaman dimuat ulang.
 - Situs memakai Vercel Speed Insights untuk mengukur kecepatan halaman. Video diputar dari YouTube.
+- Google Analytics 4 (ID G-3VYT8ZPKDK) dipasang untuk melihat halaman yang paling sering dibuka. Dimuat **hanya setelah pengguna menekan Terima** di banner di bawah layar. Tolak berarti tidak dimuat. Pilihan disimpan di peramban (localStorage kunci `lega-analitik`). Pengguna bisa mengubahnya lewat "Ubah pilihan analitik" di halaman Tentang PSA.
+- Yang dicatat Google Analytics: halaman yang dibuka dan data teknis peramban (termasuk alamat IP yang dipersingkat). Yang **tidak** dikirim: isian kalkulator, isian surat, NPWP, NIK, nama, dan teks Tanya LEGA.
+- Pengguna yang menolak tetap bisa memakai seluruh fitur. Adblocker bisa memblokir Google Analytics, sehingga angka kunjungan di Google Analytics lebih rendah dari kenyataan.
 - **Tanya LEGA** (chatbot di pojok kanan bawah) mengirim pertanyaan yang diketik pengguna ke Google Gemini untuk dijawab. Isian kalkulator dan surat tidak ikut terkirim. Pengguna diminta tidak menulis NPWP, NIK, nama, atau data pribadi lain di chatbot. Riwayat obrolan tidak disimpan oleh LEGA dan hilang saat halaman ditutup.
 - Bisa diinstal sebagai aplikasi (Android, iPhone, Chrome/Edge di komputer) dan tetap bisa dipakai tanpa internet, kecuali video.
 - Tersedia dalam bahasa Indonesia dan Inggris. Surat yang dihasilkan selalu berbahasa Indonesia karena diajukan ke DJP dan Pengadilan Pajak.
@@ -451,6 +454,7 @@ Kirim email ke hi.widodomaruf@gmail.com.
 
 ## Catatan versi
 
+- **v.2.1.4 (30 November 2026):** Google Analytics 4 ditambahkan, dimuat hanya setelah pengguna menekan Terima di banner. Pengguna bisa mengubah pilihan di Tentang PSA.
 - **v.2.1.3 (26 November 2026):** banding yang pernah diajukan tidak bisa ikut PSA, meskipun dicabut; gugatan tetap bisa dicabut. Tanya jawab baru: keputusan pengurangan sanksi tidak bisa diajukan keberatan, batas dua kali permohonan, pembayaran 10% yang kurang, siapa yang bisa memanfaatkan, PPh final UMKM, cara menghitung 10%, pembayaran sebelum 8 Oktober, SPT pembetulan, dan Coretax.
 - **v.2.1.2 (24 November 2026):** animasi halus di pita atas, kartu, laci menu HP, dan lambaian robot Tanya LEGA. FAQ: rujukan menu yang sudah dihapus diganti Kalkulator Lengkap; ditambah pertanyaan apakah LEGA situs resmi DJP. Kamus pasal tidak berubah isinya.
 - **v.2.1.1 (21 November 2026):** panah dekoratif di pilihan Cek Syarat dihapus; tautan dan tombol kecil di layar komputer diperbesar area kliknya (minimal 24 px). Tidak ada perubahan isi, aturan, atau skenario.
