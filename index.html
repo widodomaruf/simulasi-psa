@@ -24,20 +24,19 @@
 <title>LEGA - Simulator Pengurangan Sanksi PMK 71</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <script>
-/* Google Analytics 4: baru dimuat setelah pengunjung menekan "Terima" di banner. */
+/* Google Tag Manager (GA4 di dalam container): baru dimuat setelah pengunjung menekan "Terima" di banner. */
 (function () {
-  var ID = 'G-3VYT8ZPKDK', KEY = 'lega-analitik';
+  var KEY = 'lega-analitik';
   window.dataLayer = window.dataLayer || [];
   window.gtag = function () { window.dataLayer.push(arguments); };
   window.legaMuatAnalitik = function () {
     if (window.legaAnalitikAktif) return;
     window.legaAnalitikAktif = true;
+    window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
     var s = document.createElement('script');
     s.async = true;
-    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + ID;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-NVZ9X3LH';
     document.head.appendChild(s);
-    gtag('js', new Date());
-    gtag('config', ID, { anonymize_ip: true });
   };
   var pilihan = null;
   try { pilihan = localStorage.getItem(KEY); } catch (e) {}
