@@ -784,6 +784,20 @@ h1, h2, h3 { font-weight: 650; letter-spacing: -0.022em; }
 @media (max-width: 900px) {
   table.jadwal { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
 }
+/* Header ringkas di halaman selain Kalkulator: blok penjelasan dan tenggat disembunyikan, sisa bilah berisi logo dan tombol. */
+html[data-view]:not([data-view="kalkulator"]) .band { padding-top: 10px; padding-bottom: 10px; }
+html[data-view]:not([data-view="kalkulator"]) .band .eyebrow,
+html[data-view]:not([data-view="kalkulator"]) .band h1,
+html[data-view]:not([data-view="kalkulator"]) .band .lead,
+html[data-view]:not([data-view="kalkulator"]) .band .credit,
+html[data-view]:not([data-view="kalkulator"]) .band .deadlines,
+html[data-view]:not([data-view="kalkulator"]) .band .topline .ver,
+html[data-view]:not([data-view="kalkulator"]) .band .topline .inst,
+html[data-view]:not([data-view="kalkulator"]) .band .bsub { display: none !important; }
+html[data-view]:not([data-view="kalkulator"]) .band .wrap { display: flex; flex-direction: column; gap: 8px; min-height: 0; padding-top: 8px; padding-bottom: 8px; }
+html[data-view]:not([data-view="kalkulator"]) .band .wrap > * { margin: 0; }
+html[data-view]:not([data-view="kalkulator"]) .band .wrap > div:first-child { width: 100%; }
+html[data-view]:not([data-view="kalkulator"]) .band .tools { position: absolute; top: 12px; right: 24px; }
 </style>
 
 </head>
@@ -1375,6 +1389,7 @@ window.LEGA_EN = {"s":{"Isi 0 bila belum ada. Hanya sanksi yang sudah dibayar se
   function show(view, push) {
     if (VIEWS.indexOf(view) < 0) view = 'kalkulator';
     VIEWS.forEach(function (v) { $('#v-' + v).hidden = v !== view; });
+    document.documentElement.setAttribute('data-view', view);
     document.querySelectorAll('.tab, .bnav [data-view], #more [data-view]').forEach(function (t) { if (t.dataset.view === view) t.setAttribute('aria-current', 'page'); else t.removeAttribute('aria-current'); });
     var inMore = view === 'pasal' || view === 'tentang' || view === 'faq' || view === 'kontak';
     if (inMore) $('#bMore').setAttribute('aria-current', 'page'); else $('#bMore').removeAttribute('aria-current');
