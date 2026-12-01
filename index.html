@@ -754,6 +754,16 @@ body { letter-spacing: -0.005em; }
 h1, h2, h3 { font-weight: 650; letter-spacing: -0.022em; }
 .btn { border-radius: 999px; min-height: 44px; padding: 10px 18px; transition: transform .2s ease; }
 .btn:active { transform: scale(.97); }
+/* Gaya Apple, lanjutan: skala radius tiga tingkat (kartu 16, kontrol 12, chip pill), bayangan tipis, tombol kecil pill. Warna tetap. */
+.card, .panel, .firstrun, .sq, .pcard, .plan, .ans, .saran, .tut, .meterai-note, .jgrp, .li-card, .wbox {
+  border-radius: 16px; box-shadow: 0 1px 2px rgba(0, 0, 0, .04), 0 6px 18px rgba(0, 0, 0, .05);
+}
+.kbtn, .sbtn, .opt, .sopt, .seg2 button, .ssel, .field input, .field select, .field textarea, .dateq input, .where, .wizlink, .sq-msg, .tip, .issues, .btn, .tbtn, .thm, .vlink {
+  border-radius: 12px;
+}
+.tbtn, .thm, .vlink { border-radius: 999px; }
+.opt, .sopt { transition: transform .2s ease; }
+.opt:active, .sopt:active, .kbtn:active { transform: scale(.98); }
 </style>
 
 </head>
