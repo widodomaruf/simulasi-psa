@@ -764,6 +764,15 @@ h1, h2, h3 { font-weight: 650; letter-spacing: -0.022em; }
 .tbtn, .thm, .vlink { border-radius: 999px; }
 .opt, .sopt { transition: transform .2s ease; }
 .opt:active, .sopt:active, .kbtn:active { transform: scale(.98); }
+/* Menu mengambang: menu kiri (laptop) dan bilah bawah (HP) berdiri terpisah dari tepi layar. */
+@media (min-width: 761px) {
+  .tabs { top: 12px; left: 12px; bottom: 12px; height: auto; border: 0; border-radius: 20px; box-shadow: 0 1px 2px rgba(0, 0, 0, .05), 0 10px 30px rgba(0, 0, 0, .08); }
+  html:not(.side-min) body { margin-left: calc(var(--side-w) + 24px); }
+  html.side-min .tabs { transform: translateX(calc(-100% - 24px)); }
+}
+@media (max-width: 760px) {
+  .bnav { left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom, 0px)); border: 0; border-radius: 20px; box-shadow: 0 10px 30px rgba(0, 0, 0, .14); }
+}
 </style>
 
 </head>
