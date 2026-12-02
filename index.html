@@ -1414,7 +1414,7 @@ window.LEGA_EN = {"s":{"Isi 0 bila belum ada. Hanya sanksi yang sudah dibayar se
     show(h || 'kalkulator', false);
   }
   document.addEventListener('click', function (e) {
-    var t = e.target.closest('[data-view],[data-go]');
+    var t = e.target.closest('button[data-view],a[data-view],[data-go]');
     if (!t) return;
     var v = t.dataset.view || t.dataset.go; show(v); window.scrollTo({ top: 0 }); if (t.dataset.ver) setTimeout(function () { var c = document.getElementById('catatan-versi'); if (c) c.scrollIntoView({ block: 'start' }); }, 0);
   });
