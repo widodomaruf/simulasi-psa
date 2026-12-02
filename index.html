@@ -1812,7 +1812,7 @@ window.LEGA_EN = {"s":{"Isi 0 bila belum ada. Hanya sanksi yang sudah dibayar se
     h += idBlock('Yang bertanda tangan di bawah ini:', true);
     h += '<p>bersama ini mengajukan permohonan ' + esc(S.jenisMohon) + ' yang tercantum dalam ' + esc(JS_FULL[S.jenisSurat] || S.jenisSurat) + ':</p><div class="ind">' +
       r('Nomor', S.noSurat) + r('Tanggal', S.tglSurat ? fdl(S.tglSurat) : '') + r(isPBB() ? 'Tahun Pajak' : 'Masa/Tahun Pajak', S.masa) +
-      (isPBB() ? r('Denda administrasi PBB', rpv(S.dendaPBB), 1) + r('Pengurangan sebesar', rpv(S.kurangPBB), 1) + r('PBB Terutang', rpv(S.pbbTerutang), 1) : '') + '</div>';
+      r('Denda administrasi PBB*)', rpv(S.dendaPBB), 1) + r('Pengurangan sebesar*)', rpv(S.kurangPBB), 1) + r('PBB Terutang*)', rpv(S.pbbTerutang), 1) + '</div>';
     h += '<p style="margin-bottom:2px">Alasan permohonan:</p><p style="margin-top:0;white-space:pre-line">' + ph(S.alasan) + '</p>';
     h += '<p>Berdasarkan hal tersebut di atas, dengan ini dimohon ' + objekSanksi() + ' menjadi sebesar ' + rpv(S.sanksiWP) + '.</p>';
     h += '<p style="margin-bottom:4px">Sebagai kelengkapan permohonan, terlampir disampaikan:</p><table><thead><tr><th style="width:36px">No.</th><th>Jenis Dokumen</th><th style="width:90px">Set/Lembar</th></tr></thead><tbody>' +
@@ -1899,7 +1899,7 @@ window.LEGA_EN = {"s":{"Isi 0 bila belum ada. Hanya sanksi yang sudah dibayar se
       ident(true); L.push('');
       L.push('bersama ini mengajukan permohonan ' + S.jenisMohon + ' yang tercantum dalam ' + (JS_FULL[S.jenisSurat] || S.jenisSurat) + ':');
       row('  Nomor', S.noSurat); row('  Tanggal', S.tglSurat ? fdl(S.tglSurat) : ''); row(isPBB() ? '  Tahun Pajak' : '  Masa/Tahun Pajak', S.masa);
-      if (isPBB()) { row('  Denda administrasi PBB', rpt(S.dendaPBB)); row('  Pengurangan sebesar', rpt(S.kurangPBB)); row('  PBB Terutang', rpt(S.pbbTerutang)); }
+      row('  Denda administrasi PBB*)', rpt(S.dendaPBB)); row('  Pengurangan sebesar*)', rpt(S.kurangPBB)); row('  PBB Terutang*)', rpt(S.pbbTerutang));
       L.push('', 'Alasan permohonan:', v(S.alasan), '', 'Berdasarkan hal tersebut di atas, dengan ini dimohon ' + objekSanksi() + ' menjadi sebesar ' + rpt(S.sanksiWP) + '.', '', 'Sebagai kelengkapan permohonan, terlampir disampaikan:');
       lr.forEach(function (x, i) { L.push((i + 1) + '. ' + x[0] + (x[1] ? ' (' + x[1] + ')' : '')); });
       L.push('', 'Demikian surat permohonan kami sampaikan untuk dapat dipertimbangkan.', '', S.selaku, '', '', S.nama || '..........');
