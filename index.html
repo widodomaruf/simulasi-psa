@@ -798,6 +798,7 @@ html[data-view]:not([data-view="kalkulator"]) .band .wrap { display: flex; flex-
 html[data-view]:not([data-view="kalkulator"]) .band .wrap > * { margin: 0; }
 html[data-view]:not([data-view="kalkulator"]) .band .wrap > div:first-child { width: 100%; }
 html[data-view]:not([data-view="kalkulator"]) .band .tools { position: absolute; top: 12px; right: 24px; }
+.calc > .side { overflow-anchor: none; z-index: 2; }
 </style>
 
 </head>
@@ -1384,6 +1385,16 @@ window.LEGA_EN = {"s":{"Isi 0 bila belum ada. Hanya sanksi yang sudah dibayar se
     }).join('');
   })();
 
+  /* Roda mouse di atas daftar kluster menggulir daftar itu, bukan halaman (layar lebar). */
+  (function () {
+    var side = document.querySelector('.calc > .side');
+    if (!side) return;
+    side.addEventListener('wheel', function (e) {
+      if (!window.matchMedia('(min-width: 901px)').matches || side.scrollHeight <= side.clientHeight) return;
+      var atTop = side.scrollTop <= 0, atBottom = side.scrollTop + side.clientHeight >= side.scrollHeight - 1;
+      if ((e.deltaY < 0 && !atTop) || (e.deltaY > 0 && !atBottom)) { e.preventDefault(); side.scrollTop += e.deltaY; }
+    }, { passive: false });
+  })();
   /* Routing */
   var VIEWS = ['kalkulator', 'syarat', 'surat', 'pasal', 'tentang', 'faq', 'kontak'];
   function show(view, push) {
